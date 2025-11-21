@@ -1,0 +1,19 @@
+# Environment and secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Temp download/output folders
+temp_packages/
+temp_test*/
+tmp.config
+
+# nuget CLI (download locally; not committed)
+nuget.exe
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+.vscode/
